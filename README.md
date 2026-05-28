@@ -97,11 +97,6 @@ python benchmark.py
 - Short codes are deterministic for repeatability and idempotency. Collision retry adds safety when two URLs hash to the same code.
 - The redirect path increments analytics in the same request. At higher scale, this could move to an async queue or write-behind worker.
 
-## Resume Bullets
-
-- Built a Flask URL-shortening service with Base62 short-code generation, indexed SQLite persistence, redirect analytics, and REST endpoints for create/read/stat workflows.
-- Added collision-safe code allocation with salted retry and idempotent URL reuse to prevent duplicate records and stale redirects.
-- Wrote pytest coverage for URL validation, redirects, click-count updates, idempotency, and forced collision scenarios using isolated test databases.
 
 ## Future Improvements
 
