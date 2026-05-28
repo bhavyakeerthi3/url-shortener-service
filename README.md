@@ -2,7 +2,7 @@
 
 A small, production-minded URL shortener built with Flask and SQLite. The project is intentionally scoped for an SDE-1 portfolio: clear API design, deterministic short-code generation, collision handling, analytics, tests, and a benchmark script.
 
-## Why This Project Stands Out
+## Project
 
 - Deterministic Base62 short codes using SHA-256-derived hashes.
 - Collision-safe writes with salted retry instead of silent overwrite/ignore behavior.
